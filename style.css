@@ -1,0 +1,363 @@
+body {
+    width: 1400px; 
+    height: 100vh; 
+    margin: 0 auto;  
+    margin:  20px 100px 20px 100px;
+   
+}
+
+.container{
+width: 95%; 
+    
+    padding: 0px 100px 0px 100px; 
+    background: white; 
+    border-radius: 0px; 
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+ 
+
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    
+}
+.head{
+    color: rgb(246, 83, 13);
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+   
+    
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.nav-links a {
+    text-decoration: none;
+    color:rgb(0, 22, 119);;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+
+}
+.nav-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background: #333;
+}
+.btn{
+    padding: 8px 20px;
+    font-size: 14px;
+    color: rgb(39, 52, 111);;
+    border: 2px solid #FF5722;
+    background: transparent;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 100s;
+
+}
+.cart-notification {
+    width: 8px;
+    height: 8px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.photooo{
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+.photo{
+    background-image: url("./images/ella-olsson-mmnKI8kMxpc-unsplash.jpg");
+    background-repeat: no-repeat;
+    color: white;
+    background-size: cover;
+    border-radius: 20px;
+    padding :20px 0px 20px 50px;
+    
+}
+
+.photo h1{
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px auto; 
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+   
+.photo button{
+    font-size: 14px;
+    color: rgb(39, 52, 111);
+    border: 2px white;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    padding: 10px;
+}
+.food{
+    padding: 20px;
+    width:60% ;
+}
+.food h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.food p{
+    opacity: 50%;
+}
+
+.images{
+    display: flex;
+    object-fit: cover; 
+    gap: 20px;
+}
+.span img{
+    display: flex;
+    width: 80px;  
+    height: 80px;
+    gap: 20px;
+    
+}
+.span p{
+    display: flex;
+    flex-direction: column;
+    opacity: 50%;
+    align-items: center;
+}
+.images img{
+    border-radius: 50%;
+}
+.hr{
+   
+    opacity: 50%;
+}
+.foot{
+    display: flex;
+    gap: 20px;
+}
+.bfoot{
+    width: 250px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+    
+}
+.counter button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 28px;
+    padding: 5px;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+}
+.counter .minus {
+    color: red;
+}
+.counter .plus {
+    color: green;
+}
+.counter span {
+    font-size: 18px;
+    font-weight: bold;
+}
+.coumter{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    width: 90px;
+}
+.coumter button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 28px;
+    padding: 5px;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+}
+.coumter .minus {
+    color: red;
+}
+.coumter .plus {
+    color: green;
+}
+.coumter span {
+    font-size: 18px;
+    font-weight: bold;
+}
+.divs{
+    padding: 20px;
+}
+.image_container{
+    background-image: url("./images/Greek\ salad.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 250px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.rating{
+    display: flex;
+    justify-content: space-between;
+}
+.stars{
+    color:  #FF5722;
+}
+.mfoot{
+    width: 280px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.nfoot{
+    width: 250px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.lfoot{
+    width: 280px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.imge_container{
+    background-image: url("./images/Screenshot\ 2025-03-20\ 164902.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 280px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.imag_container{
+    background-image: url("./images/clover\ salad.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 250px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+
+}
+.imageee_container{
+    background-image: url("./images/boubon\ chicken.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 280px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.footme{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+.Afoot{
+    width: 250px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.Cfoot{
+    width: 280px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.Dfoot{
+    width: 250px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+.Zfoot{
+    width: 280px;
+    box-shadow: 10px 10px 30px 20px rgba(10, 10, 10, 0.1); 
+    box-sizing: border-box;
+    border-radius: 20px;
+} 
+.image_bontainer{
+    background-image: url("./images/chicken\ stick.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 250px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.imge_montainer{
+    background-image: url("./images/cooked\ noodles.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 280px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.imag_gontainer{
+    background-image: url("./images/Screenshot\ 2025-03-20\ 165058.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 250px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.imageee_vontainer{
+    background-image: url("./images/Screenshot\ 2025-03-20\ 165225.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    width: 280px;
+    border-radius: 20px 20px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+
